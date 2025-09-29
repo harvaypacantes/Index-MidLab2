@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lab 1 Questions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #d6adf1;
+      padding: 40px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1d4ed8;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background-color: #f0ecec;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    label, p {
+      font-weight: bold;
+      margin-top: 20px;
+      display: block;
+    }
+
+    input[type="text"],
+    input[placeholder] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 2px solid #26c6da;
+      box-sizing: border-box;
+      background-color: #e0f7fa;
+    }
+
+    input[type="radio"] {
+      margin-right: 5px;
+    }
+
+    .radio-label {
+      color: #561ddd;
+      margin-right: 20px;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    .checkbox-label {
+      color: #f04a60;
+      margin-right: 20px;
+    }
+
+    .question-group {
+      margin-bottom: 25px;
+    }
+
+    hr {
+      margin: 40px 0;
+      border: none;
+      border-top: 2px solid #ddd;
+    }
+
+    button {
+      display: block;
+      margin: 30px auto 0;
+      background-color: #1d4ed8;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>LAB 1 QUESTIONS</h1>
+
+    <div class="question-group">
+      <label>1. Where is University of Baguio located?</label>
+      <input type="text" placeholder="Enter Your Answer" />
+
+      <label>2. What is the summer capital of the Philippines?</label>
+      <input type="text" placeholder="Enter Your Answer" />
+
+      <label>3. How many students are currently enrolled in University of Baguio?</label>
+      <input type="text" placeholder="Enter Your Answer" />
+
+      <label>4. Who is the Mayor of Baguio?</label>
+      <input type="text" placeholder="Enter Your Answer" />
+    </div>
+
+    <hr />
+
+    <div class="question-group">
+      <label>1. When was the University of Baguio created?</label>
+      <label class="radio-label"><input type="radio" name="ub_created" /> August 8, 1984</label>
+      <label class="radio-label"><input type="radio" name="ub_created" /> October 9, 1984</label>
+      <label class="radio-label"><input type="radio" name="ub_created" /> August 8, 1884</label>
+
+      <br /><br />
+
+      <label>2. How old is the University of Baguio?</label>
+      <label class="radio-label"><input type="radio" name="ub_age" /> 90 years old</label>
+      <label class="radio-label"><input type="radio" name="ub_age" /> 77 years old</label>
+      <label class="radio-label"><input type="radio" name="ub_age" /> 88 years old</label>
+
+      <br /><br />
+
+      <label>3. Which is the largest University in Baguio?</label>
+      <label class="radio-label"><input type="radio" name="largest_uni" /> Saint Louis University</label>
+      <label class="radio-label"><input type="radio" name="largest_uni" /> University of Baguio</label>
+      <label class="radio-label"><input type="radio" name="largest_uni" /> University of Cordillera</label>
+    </div>
+
+    <hr />
+
+    <div class="question-group">
+      <label>1. What do you usually do on your free time?</label>
+      <label class="checkbox-label"><input type="checkbox" /> Soccer</label>
+      <label class="checkbox-label"><input type="checkbox" /> Basketball</label>
+      <label class="checkbox-label"><input type="checkbox" /> Badminton</label>
+      <label class="checkbox-label"><input type="checkbox" /> Volleyball</label>
+
+      <br /><br />
+
+      <label>2. What kind of pets do you have?</label>
+      <label class="checkbox-label"><input type="checkbox" /> Dogs</label>
+      <label class="checkbox-label"><input type="checkbox" /> Cats</label>
+      <label class="checkbox-label"><input type="checkbox" /> Birds</label>
+      <label class="checkbox-label"><input type="checkbox" /> Hamsters</label>
+      <label class="checkbox-label"><input type="checkbox" /> Fishes</label>
+
+      <br /><br />
+
+      <label>3. What food do you like to eat?</label>
+      <label class="checkbox-label"><input type="checkbox" /> Ice Cream</label>
+      <label class="checkbox-label"><input type="checkbox" /> Burger</label>
+      <label class="checkbox-label"><input type="checkbox" /> Spaghetti</label>
+      <label class="checkbox-label"><input type="checkbox" /> Fries</label>
+      <label class="checkbox-label"><input type="checkbox" /> Fruits</label>
+    </div>
+
+    <button>SUBMIT</button>
+  </div>
+</body>
+</html>
